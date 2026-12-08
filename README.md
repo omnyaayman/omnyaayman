@@ -204,4 +204,3 @@ Have a project idea, collaboration, or data challenge in mind? Feel free to reac
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:F78DA7&height=115&section=footer&text=Thanks%20for%20visiting!%20%E2%9C%A8&fontSize=20&fontColor=FFFFFF&fontAlignY=72" width="100%" />
 
 </div>
-ممكن تظبط الريدمي بتاع الفصحه بتاعتي احسن شويه وتظبط الدنيا لو حاجه عايزه تتظبط ككشكل او كلام كده يعني لو حاجه تتضاف تدي كريتيف كده يعني ف شوف
