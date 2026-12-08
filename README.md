@@ -1,38 +1,41 @@
 <div align="center">
 
-<!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:F78DA7&height=175&section=header&text=Omnya%20Ayman&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20AI%20%E2%80%A2%20Data%20Engineering&descSize=15&descAlignY=58&descColor=F78DA7" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:F78DA7&height=190&section=header&text=Omnya%20Ayman&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20AI%20%E2%80%A2%20Data%20Engineering&descSize=15&descAlignY=58&descColor=F78DA7&animation=fadeIn" width="100%" alt="header" />
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=26&duration=2600&pause=1000&color=F78DA7&center=true&vCenter=true&width=740&height=55&lines=Hi%2C+I'm+Omnya+Ayman+%F0%9F%91%8B;Computer+%26+Data+Science+Student+%F0%9F%8E%93;Turning+Raw+Data+into+Smart+Decisions+%E2%9C%A8;ML+%7C+AI+%7C+Data+Analysis+%26+Engineering+%F0%9F%A4%96" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=24&duration=2600&pause=1000&color=F78DA7&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Omnya+Ayman+%F0%9F%91%8B;Computer+%26+Data+Science+Student+%F0%9F%8E%93;Turning+Raw+Data+into+Smart+Decisions+%E2%9C%A8;ML+%7C+AI+%7C+Data+Analysis+%26+Engineering+%F0%9F%A4%96" alt="Typing SVG" />
 
-<!-- Quick Profile Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=omnyaayman&label=PROFILE%20VIEWS&color=F78DA7&style=for-the-badge&labelColor=1A1B27" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/omnya-ayman-945223375">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-70A5FD?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A1B27" alt="LinkedIn" />
-  </a>
-  <a href="mailto:omnyaayman033@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach%20Out-BB9AF7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B27" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/omnya-ayman-945223375"><img src="https://img.shields.io/badge/LinkedIn-Connect-70A5FD?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A1B27" alt="LinkedIn" /></a>
+  <a href="mailto:omnyaayman033@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-BB9AF7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B27" alt="Email" /></a>
+</p>
+
+<!-- Quick navigation -->
+<p>
+  <a href="#-about-me">About</a> •
+  <a href="#-hello-world">Code</a> •
+  <a href="#-skill-radar">Skills</a> •
+  <a href="#-tech-stack">Stack</a> •
+  <a href="#-github-analytics">Stats</a> •
+  <a href="#-lets-connect">Contact</a>
 </p>
 
 </div>
 
 ---
 
-<!-- About Me + Photo -->
+## 🌟 About Me
+
 <table>
   <tr>
     <td width="64%" valign="top">
 
-### 🌟 About Me
-
 - 🎓 **Computer Science Student** at **Helwan National University**
-- 🤖 Passionate about **Machine Learning**, **Deep Learning**, **Data Analysis**, **Data Engineering**, and **AI**
-- 🛠️ Building projects using **Python**, **ML models**, **SQL**, and **Data Visualization** tools
-- 📊 Turning raw datasets into clear insights, predictive models, and actionable dashboards
-- 🌱 Always learning, experimenting, and pushing new ideas into real-world impact
+- 🤖 Passionate about **Machine Learning**, **Deep Learning**, **Data Analysis**, **Data Engineering** and **AI**
+- 🛠️ I build projects with **Python**, **ML models**, **SQL** and **data visualization** tools
+- 📊 I turn raw datasets into clear insights, predictive models and actionable dashboards
+- 🌱 Always learning, experimenting, and pushing ideas into real-world impact
+
+> 💡 *"Data is only useful when it helps someone make a better decision."*
 
     </td>
     <td width="36%" align="center" valign="middle">
@@ -41,7 +44,27 @@
   </tr>
 </table>
 
-<br/>
+---
+
+## 🐍 Hello World
+
+```python
+class OmnyaAyman:
+    def __init__(self):
+        self.role = "Computer & Data Science Student"
+        self.university = "Helwan National University"
+        self.focus = ["Machine Learning", "Deep Learning", "Data Analysis", "Data Engineering"]
+        self.tools = ["Python", "SQL", "Pandas", "Scikit-Learn", "Power BI"]
+        self.learning = ["Deep Learning", "Data Pipelines"]
+        self.open_to = ["Internships", "Collaborations", "Hackathons"]
+
+    def say_hi(self):
+        return "Let's turn data into decisions! 🚀"
+```
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily quote" />
+</div>
 
 ---
 
@@ -97,28 +120,24 @@ flowchart LR
 
 </div>
 
-<br/>
-
 ---
 
 ## 🎯 Skill Radar
 
 <div align="center">
 
-| Domain | Focus Areas | Momentum |
+| Domain | Focus Areas | Key Tools |
 | :--- | :--- | :--- |
-| 🤖 **Machine Learning & AI** | Predictive modeling, feature engineering & classification | `██████████░░` **85%** |
-| 🧠 **Deep Learning** | Neural networks, model training & tuning | `█████████░░░` **80%** |
-| 📊 **Data Analysis & BI** | EDA, statistical insights & Power BI dashboards | `███████████░` **90%** |
-| 🛠️ **Data Engineering & SQL** | Analytical queries, data cleaning & pipelines | `█████████░░░` **75%** |
+| 🤖 **Machine Learning & AI** | Predictive modeling, feature engineering & classification | `Scikit-Learn` `Pandas` |
+| 🧠 **Deep Learning** | Neural networks, model training & tuning | `Keras` `TensorFlow` |
+| 📊 **Data Analysis & BI** | EDA, statistical insights & dashboards | `Power BI` `Matplotlib` |
+| 🛠️ **Data Engineering & SQL** | Analytical queries, data cleaning & pipelines | `SQL` `Python` |
 
 </div>
 
-<br/>
-
 ---
 
-## 🚀 Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -138,10 +157,14 @@ flowchart LR
 #### 📊 Analytics & Business Intelligence
 ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-009688?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+
+#### 🔧 Tools & Workflow
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
-
-<br/>
 
 ---
 
@@ -149,17 +172,27 @@ flowchart LR
 
 <div align="center">
 
-<!-- Profile Details Summary Card -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omnyaayman&theme=tokyonight" width="92%" alt="GitHub Profile Summary" />
 
-<br/>
-
-<!-- Stats + Most Commit Language Side-by-Side -->
 <p>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omnyaayman&theme=tokyonight" height="175" alt="GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=omnyaayman&theme=tokyonight" height="175" alt="Top Languages" />
 </p>
 
+</div>
+
+---
+
+### 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=omnyaayman&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omnyaayman&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </div>
 
 ---
@@ -185,23 +218,16 @@ flowchart LR
 
 <div align="center">
 
-Have a project idea, collaboration, or data challenge in mind? Feel free to reach out!
+**Have a project idea, an internship opportunity, or a data challenge in mind? I'd love to hear from you!**
 
 <br/>
 
-<a href="mailto:omnyaayman033@gmail.com">
-  <img src="https://img.shields.io/badge/omnyaayman033%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Omnya" />
-</a>
-<a href="https://www.linkedin.com/in/omnya-ayman-945223375">
-  <img src="https://img.shields.io/badge/LinkedIn-Omnya%20Ayman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Omnya" />
-</a>
-<a href="https://github.com/omnyaayman">
-  <img src="https://img.shields.io/badge/GitHub-omnyaayman-1A1B27?style=for-the-badge&logo=github&logoColor=F78DA7" alt="GitHub Omnya" />
-</a>
+<a href="mailto:omnyaayman033@gmail.com"><img src="https://img.shields.io/badge/omnyaayman033%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Omnya" /></a>
+<a href="https://www.linkedin.com/in/omnya-ayman-945223375"><img src="https://img.shields.io/badge/LinkedIn-Omnya%20Ayman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Omnya" /></a>
+<a href="https://github.com/omnyaayman"><img src="https://img.shields.io/badge/GitHub-omnyaayman-1A1B27?style=for-the-badge&logo=github&logoColor=F78DA7" alt="GitHub Omnya" /></a>
 
 <br/><br/>
 
-<!-- Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:F78DA7&height=115&section=footer&text=Thanks%20for%20visiting!%20%E2%9C%A8&fontSize=20&fontColor=FFFFFF&fontAlignY=72" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:F78DA7&height=115&section=footer&text=Thanks%20for%20visiting!%20%E2%9C%A8&fontSize=20&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="footer" />
 
 </div>
